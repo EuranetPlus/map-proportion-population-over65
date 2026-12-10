@@ -4,10 +4,15 @@
   "legend1": "Aucune donnée disponible",
   "tooltip1": "de la population",
   "textSourceDescription": "Source",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Note",
-  "textNote": "Part de la population âgée de plus de 65 ans basée sur les statistiques relatives à la part de la population âgée de 65 à 79 ans et de plus de 79 ans.",
+  "textNote": "Ces chiffres représentent la part cumulée des personnes âgées de 65 à 79 ans et de 80 ans et plus dans la population totale de chaque pays au 1er janvier 2025. Les chiffres pour la France, la Pologne et la Roumanie sont préliminaires et/ou estimés.",
   "textDataAccess": "Accéder aux données",
   "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010__custom_12163365/default/table?lang=en",
-  "textCountryClick": "Cliquez pour plus d'informations"
+  "textCountryClick": "Cliquez pour plus d'informations",
+  "title": "Quelle est la part des personnes âgées de 65 ans et plus dans l'UE ?",
+  "subtitle": "En 2025, 21,9 % de la population de l'UE était âgée de 65 ans et plus, contre 21,6 % en 2024 et 19,1 % en 2015. L'Italie affichait la part la plus élevée (24,7 %), tandis que le Luxembourg présentait la plus faible (15,2 %).",
+  "linkDataAccessDescription": "Accéder aux données",
+  "customUnitLabel": "de la population",
+  "tooltipExtraInfoLabel": "Cliquez pour plus d'informations"
 }

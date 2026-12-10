@@ -4,10 +4,15 @@
   "legend1": "Níl aon sonraí ar fáil",
   "tooltip1": "daonra",
   "textSourceDescription": "Foinse",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Nóta",
-  "textNote": "Sciar an daonra os cionn 65 bliain d'aois bunaithe ar staitisticí i gcomparáid le sciar an daonra idir 65 agus 79 bliain d'aois agus os cionn 79 bliain d'aois.",
+  "textNote": "Léiríonn na figiúirí an sciar comhcheangailte de dhaoine idir 65–79 bliain d’aois agus 80 bliain d’aois agus os a chionn i ndaonra iomlán gach tíre amhail an 1 Eanáir 2025. Is réamhfhigiúirí agus/nó meastacháin iad na figiúirí don Fhrainc, don Pholainn agus don Rómáin.",
   "textDataAccess": "Rochtain ar na sonraí",
   "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010__custom_12163365/default/table?lang=en",
-  "textCountryClick": "Cliceáil le haghaidh tuilleadh eolais"
+  "textCountryClick": "Cliceáil le haghaidh tuilleadh eolais",
+  "title": "Cad é sciar na ndaoine atá 65 bliain d'aois agus os a chionn san AE?",
+  "subtitle": "Sa bhliain 2025, bhí 21.9% de dhaonra an AE 65 bliain d'aois agus os a chionn, suas ó 21.6% sa bhliain 2024 agus 19.1% sa bhliain 2015. Bhí an sciar is airde ag an Iodáil ag 24.7%, agus bhí an sciar is ísle ag Lucsamburg ag 15.2%.",
+  "linkDataAccessDescription": "Rochtain ar na sonraí",
+  "customUnitLabel": "daonra",
+  "tooltipExtraInfoLabel": "Cliceáil le haghaidh tuilleadh eolais"
 }

@@ -4,10 +4,15 @@
   "legend1": "Nejsou k dispozici žádná data",
   "tooltip1": "populace",
   "textSourceDescription": "Zdroj",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Poznámka",
-  "textNote": "Podíl populace nad 65 let na základě statistik k podílu populace ve věku 65–79 let a nad 79 let.",
+  "textNote": "Údaje představují kombinovaný podíl osob ve věku 65–79 let a 80 let a starších na celkovém počtu obyvatel každé země k 1. lednu 2025. Údaje pro Francii, Polsko a Rumunsko jsou předběžné a/nebo odhadované.",
   "textDataAccess": "Přístup k datům",
   "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010__custom_12163365/default/table?lang=cs",
-  "textCountryClick": "Klikněte pro více informací"
+  "textCountryClick": "Klikněte pro více informací",
+  "title": "Jaký je podíl lidí ve věku 65 let a starších v EU?",
+  "subtitle": "V roce 2025 bylo 21,9 % populace EU ve věku 65 let a více, což je nárůst oproti 21,6 % v roce 2024 a 19,1 % v roce 2015. Nejvyšší podíl zaznamenala Itálie s 24,7 %, zatímco Lucembursko mělo nejnižší s 15,2 %.",
+  "linkDataAccessDescription": "Přístup k datům",
+  "customUnitLabel": "populace",
+  "tooltipExtraInfoLabel": "Klikněte pro více informací"
 }

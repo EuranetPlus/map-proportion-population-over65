@@ -4,10 +4,15 @@
   "legend1": "No data available",
   "tooltip1": "of population",
   "textSourceDescription": "Source",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Note",
-  "textNote": "Population share over 65 based on statistics to population share aged 65-79 and over 79.",
+  "textNote": "The figures represent the combined share of people aged 65–79 and 80 and over in each country's total population as of 1 January 2025. Figures for France, Poland and Romania are preliminary and/or estimated.",
   "textDataAccess": "Access the data",
   "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010__custom_12163365/default/table?lang=en",
-  "textCountryClick": "Click for more info"
+  "textCountryClick": "Click for more info",
+  "title": "What is the share of people aged 65 and over in the EU?",
+  "subtitle": "In 2025, 21.9% of the EU population was aged 65 and over, up from 21.6% in 2024 and 19.1% in 2015. Italy recorded the highest share at 24.7%, while Luxembourg had the lowest at 15.2%.",
+  "linkDataAccessDescription": "Access the data",
+  "customUnitLabel": "of population",
+  "tooltipExtraInfoLabel": "Click for more info"
 }

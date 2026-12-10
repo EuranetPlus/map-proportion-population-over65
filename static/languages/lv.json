@@ -4,10 +4,15 @@
   "legend1": "Dati nav pieejami",
   "tooltip1": "iedzīvotāju",
   "textSourceDescription": "Avots",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Piezīme",
-  "textNote": "Iedzīvotāju īpatsvars vecumā virs 65 gadiem, pamatojoties uz statistiku, attiecībā pret iedzīvotāju īpatsvaru vecumā no 65 līdz 79 gadiem un vecākiem par 79 gadiem.",
+  "textNote": "Šie skaitļi atspoguļo 65–79 gadus vecu un 80 gadus vecu un vecāku iedzīvotāju kopējo īpatsvaru katras valsts iedzīvotāju skaitā uz 2025. gada 1. janvāri. Francijas, Polijas un Rumānijas skaitļi ir provizoriski un/vai aplēsti.",
   "textDataAccess": "Piekļūstiet datiem",
   "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010__custom_12163365/default/table?lang=en",
-  "textCountryClick": "Noklikšķiniet, lai iegūtu plašāku informāciju"
+  "textCountryClick": "Noklikšķiniet, lai iegūtu plašāku informāciju",
+  "title": "Kāda ir 65 gadus vecu un vecāku iedzīvotāju daļa ES?",
+  "subtitle": "2025. gadā 21,9 % ES iedzīvotāju bija 65 gadus veci un vecāki, salīdzinot ar 21,6 % 2024. gadā un 19,1 % 2015. gadā. Itālijā bija reģistrēta augstākā daļa — 24,7 %, savukārt Luksemburgā — zemākā — 15,2 %.",
+  "linkDataAccessDescription": "Piekļūstiet datiem",
+  "customUnitLabel": "iedzīvotāju",
+  "tooltipExtraInfoLabel": "Noklikšķiniet, lai iegūtu plašāku informāciju"
 }

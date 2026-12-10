@@ -4,10 +4,15 @@
   "legend1": "Ni na voljo podatkov",
   "tooltip1": "prebivalstva",
   "textSourceDescription": "Vir",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Opomba",
-  "textNote": "Delež prebivalstva, starejšega od 65 let, na podlagi statističnih podatkov v primerjavi z deležem prebivalstva, starega od 65 do 79 let in nad 79 let.",
+  "textNote": "Številke predstavljajo skupni delež ljudi, starih 65–79 let in 80 let in več, v celotnem prebivalstvu posamezne države na dan 1. januarja 2025. Podatki za Francijo, Poljsko in Romunijo so predhodni in/ali ocenjeni.",
   "textDataAccess": "Dostop do podatkov",
   "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010__custom_12163365/default/table?lang=en",
-  "textCountryClick": "Kliknite za več informacij"
+  "textCountryClick": "Kliknite za več informacij",
+  "title": "Kolikšen je delež ljudi, starih 65 let in več, v EU?",
+  "subtitle": "Leta 2025 je bilo 21,9 % prebivalstva EU starih 65 let in več, kar je več kot 21,6 % leta 2024 in 19,1 % leta 2015. Italija je zabeležila najvišji delež, 24,7 %, Luksemburg pa najnižjega, 15,2 %.",
+  "linkDataAccessDescription": "Dostop do podatkov",
+  "customUnitLabel": "prebivalstva",
+  "tooltipExtraInfoLabel": "Kliknite za več informacij"
 }

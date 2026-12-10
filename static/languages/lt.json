@@ -4,10 +4,15 @@
   "legend1": "Nėra duomenų",
   "tooltip1": "gyventojų",
   "textSourceDescription": "Šaltinis",
-  "textSource": "Eurostatas",
+  "textSource": "Eurostatas (2026 m.)",
   "textNoteDescription": "Pastaba",
-  "textNote": "Vyresnių nei 65 metų gyventojų dalis, remiantis statistika, palyginti su 65–79 metų ir vyresnių nei 79 metų gyventojų dalimi.",
+  "textNote": "Šie skaičiai rodo bendrą 65–79 metų ir 80 metų bei vyresnių gyventojų dalį kiekvienos šalies gyventojų skaičiuje 2025 m. sausio 1 d. Prancūzijos, Lenkijos ir Rumunijos skaičiai yra preliminarūs ir (arba) apytiksliai.",
   "textDataAccess": "Prieiga prie duomenų",
   "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010__custom_12163365/default/table?lang=en",
-  "textCountryClick": "Spustelėkite norėdami gauti daugiau informacijos"
+  "textCountryClick": "Spustelėkite norėdami gauti daugiau informacijos",
+  "title": "Kokia yra 65 metų ir vyresnių žmonių dalis ES?",
+  "subtitle": "2025 m. 21,9 % ES gyventojų buvo 65 metų ir vyresni, palyginti su 21,6 % 2024 m. ir 19,1 % 2015 m. Didžiausia dalis buvo užfiksuota Italijoje – 24,7 %, o mažiausia – Liuksemburge – 15,2 %.",
+  "linkDataAccessDescription": "Prieiga prie duomenų",
+  "customUnitLabel": "gyventojų",
+  "tooltipExtraInfoLabel": "Spustelėkite norėdami gauti daugiau informacijos"
 }

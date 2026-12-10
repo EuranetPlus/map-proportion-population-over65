@@ -4,10 +4,15 @@
   "legend1": "Não há dados disponíveis.",
   "tooltip1": "da população",
   "textSourceDescription": "Fonte",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Observação",
-  "textNote": "Proporção da população com mais de 65 anos, com base em estatísticas sobre a proporção da população entre 65 e 79 anos e com mais de 79 anos.",
+  "textNote": "Os números representam a proporção combinada de pessoas com idades entre 65 e 79 anos e com 80 anos ou mais na população total de cada país em 1 de janeiro de 2025. Os números para França, Polônia e Romênia são preliminares e/ou estimados.",
   "textDataAccess": "Acesse os dados",
   "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010__custom_12163365/default/table?lang=en",
-  "textCountryClick": "Clique para mais informações"
+  "textCountryClick": "Clique para mais informações",
+  "title": "Qual é a percentagem de pessoas com 65 anos ou mais na UE?",
+  "subtitle": "Em 2025, 21,9% da população da UE tinha 65 anos ou mais, um aumento em relação aos 21,6% em 2024 e aos 19,1% em 2015. A Itália registrou a maior percentagem, com 24,7%, enquanto Luxemburgo teve a menor, com 15,2%.",
+  "linkDataAccessDescription": "Acesse os dados",
+  "customUnitLabel": "da população",
+  "tooltipExtraInfoLabel": "Clique para mais informações"
 }

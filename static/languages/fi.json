@@ -4,10 +4,15 @@
   "legend1": "Ei tietoja saatavilla",
   "tooltip1": "väestöstä",
   "textSourceDescription": "Lähde",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Huomautus",
-  "textNote": "Yli 65-vuotiaiden väestönosuus tilastojen perusteella suhteessa 65–79-vuotiaiden ja yli 79-vuotiaiden väestönosuuteen.",
+  "textNote": "Luvut edustavat 65–79-vuotiaiden ja 80 vuotta täyttäneiden yhteenlaskettua osuutta kunkin maan kokonaisväestöstä 1. tammikuuta 2025. Ranskan, Puolan ja Romanian luvut ovat alustavia ja/tai arvioita.",
   "textDataAccess": "Käytä tietoja",
   "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010__custom_12163365/default/table?lang=en",
-  "textCountryClick": "Klikkaa saadaksesi lisätietoja"
+  "textCountryClick": "Klikkaa saadaksesi lisätietoja",
+  "title": "Mikä on 65-vuotiaiden ja sitä vanhempien osuus EU:ssa?",
+  "subtitle": "Vuonna 2025 EU:n väestöstä 21,9 % oli 65-vuotiaita tai vanhempia, kun vastaavat luvut vuonna 2024 olivat 21,6 % ja vuonna 2015 19,1 %. Italiassa osuus oli suurin, 24,7 %, kun taas Luxemburgissa se oli pienin, 15,2 %.",
+  "linkDataAccessDescription": "Käytä tietoja",
+  "customUnitLabel": "väestöstä",
+  "tooltipExtraInfoLabel": "Klikkaa saadaksesi lisätietoja"
 }

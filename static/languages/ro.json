@@ -4,10 +4,15 @@
   "legend1": "Nu sunt disponibile date",
   "tooltip1": "din populație",
   "textSourceDescription": "Sursă",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Nota",
-  "textNote": "Procentul populației de peste 65 de ani, bazat pe statistici, raportat la procentul populației cu vârsta cuprinsă între 65 și 79 de ani și peste 79 de ani.",
+  "textNote": "Cifrele reprezintă ponderea combinată a persoanelor cu vârsta cuprinsă între 65 și 79 de ani și de 80 de ani și peste în populația totală a fiecărei țări la 1 ianuarie 2025. Cifrele pentru Franța, Polonia și România sunt preliminare și/sau estimate.",
   "textDataAccess": "Accesați datele",
   "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010__custom_12163365/default/table?lang=ro",
-  "textCountryClick": "Faceți clic pentru mai multe informații"
+  "textCountryClick": "Faceți clic pentru mai multe informații",
+  "title": "Care este ponderea persoanelor în vârstă de 65 de ani și peste în UE?",
+  "subtitle": "În 2025, 21,9% din populația UE avea vârsta de 65 de ani și peste, în creștere față de 21,6% în 2024 și 19,1% în 2015. Italia a înregistrat cea mai mare pondere, de 24,7%, în timp ce Luxemburg a avut cea mai mică, de 15,2%.",
+  "linkDataAccessDescription": "Accesați datele",
+  "customUnitLabel": "din populație",
+  "tooltipExtraInfoLabel": "Faceți clic pentru mai multe informații"
 }

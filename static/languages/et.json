@@ -4,10 +4,15 @@
   "legend1": "Andmed pole saadaval",
   "tooltip1": "elanikkonnast",
   "textSourceDescription": "Allikas",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Märkus",
-  "textNote": "Üle 65-aastaste elanike osakaal statistika põhjal võrreldes 65–79-aastaste ja üle 79-aastaste elanikkonna osakaaluga.",
+  "textNote": "Arvud kajastavad 65–79-aastaste ja 80-aastaste ning vanemate inimeste osakaalu iga riigi kogurahvastikust seisuga 1. jaanuar 2025. Prantsusmaa, Poola ja Rumeenia andmed on esialgsed ja/või hinnangulised.",
   "textDataAccess": "Juurdepääs andmetele",
   "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010__custom_12163365/default/table?lang=en",
-  "textCountryClick": "Lisateabe saamiseks klõpsake"
+  "textCountryClick": "Lisateabe saamiseks klõpsake",
+  "title": "Milline on 65-aastaste ja vanemate inimeste osakaal ELis?",
+  "subtitle": "2025. aastal oli 65-aastased ja vanemad 21,9% ELi elanikkonnast, mis on tõus võrreldes 21,6%-ga 2024. aastal ja 19,1%-ga 2015. aastal. Itaalias registreeriti kõrgeim osakaal 24,7%, samas kui Luksemburgis oli see madalaim 15,2%.",
+  "linkDataAccessDescription": "Juurdepääs andmetele",
+  "customUnitLabel": "elanikkonnast",
+  "tooltipExtraInfoLabel": "Lisateabe saamiseks klõpsake"
 }

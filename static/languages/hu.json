@@ -4,10 +4,15 @@
   "legend1": "Nincsenek elérhető adatok",
   "tooltip1": "a lakosság",
   "textSourceDescription": "Forrás",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Jegyzet",
-  "textNote": "A 65 év feletti népesség aránya a statisztikák alapján a 65-79 évesek és a 79 év felettiek népességarányához viszonyítva.",
+  "textNote": "Az adatok a 65–79 évesek és a 80 év felettiek együttes arányát mutatják az egyes országok teljes népességében 2025. január 1-jei állapot szerint. Franciaország, Lengyelország és Románia adatai előzetesek és/vagy becsültek.",
   "textDataAccess": "Hozzáférés az adatokhoz",
   "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010__custom_12163365/default/table?lang=en",
-  "textCountryClick": "Kattintson a további információkért"
+  "textCountryClick": "Kattintson a további információkért",
+  "title": "Mekkora a 65 éves és idősebb lakosság aránya az EU-ban?",
+  "subtitle": "2025-ben az EU lakosságának 21,9%-a volt 65 éves vagy idősebb, szemben a 2024-es 21,6%-kal és a 2015-ös 19,1%-kal. Olaszországban volt a legmagasabb, 24,7%-os, míg Luxemburgban a legalacsonyabb, 15,2%-os arány.",
+  "linkDataAccessDescription": "Hozzáférés az adatokhoz",
+  "customUnitLabel": "a lakosság",
+  "tooltipExtraInfoLabel": "Kattintson a további információkért"
 }

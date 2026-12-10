@@ -4,10 +4,15 @@
   "legend1": "Inga data tillgängliga",
   "tooltip1": "av befolkningen",
   "textSourceDescription": "Källa",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Notera",
-  "textNote": "Befolkningsandel över 65 baserat på statistik till befolkningsandel i åldern 65-79 år och över 79 år.",
+  "textNote": "Siffrorna representerar den sammanlagda andelen personer i åldern 65–79 år och 80 år och äldre av varje lands totala befolkning per den 1 januari 2025. Siffrorna för Frankrike, Polen och Rumänien är preliminära och/eller uppskattade.",
   "textDataAccess": "Åtkomst till data",
   "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010__custom_12163365/default/table?lang=en",
-  "textCountryClick": "Klicka för mer information"
+  "textCountryClick": "Klicka för mer information",
+  "title": "Hur stor är andelen personer som är 65 år och äldre i EU?",
+  "subtitle": "År 2025 var 21,9 % av EU:s befolkning 65 år och äldre, en ökning från 21,6 % år 2024 och 19,1 % år 2015. Italien hade den högsta andelen med 24,7 %, medan Luxemburg hade den lägsta med 15,2 %.",
+  "linkDataAccessDescription": "Åtkomst till data",
+  "customUnitLabel": "av befolkningen",
+  "tooltipExtraInfoLabel": "Klicka för mer information"
 }

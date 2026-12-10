@@ -4,10 +4,15 @@
   "legend1": "Keine Daten verfügbar",
   "tooltip1": "Bevölkerung",
   "textSourceDescription": "Quelle",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Notiz",
-  "textNote": "Bevölkerungsanteil über 65 Jahre basierend auf Statistiken im Verhältnis zum Bevölkerungsanteil im Alter von 65-79 Jahren und über 79 Jahren.",
+  "textNote": "Die Zahlen geben den kombinierten Anteil der 65- bis 79-Jährigen und der über 80-Jährigen an der Gesamtbevölkerung der jeweiligen Länder zum 1. Januar 2025 an. Die Zahlen für Frankreich, Polen und Rumänien sind vorläufig und/oder geschätzt.",
   "textDataAccess": "Greifen Sie auf die Daten zu.",
   "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010__custom_12163365/default/table?lang=en",
-  "textCountryClick": "Klicken Sie hier für weitere Informationen."
+  "textCountryClick": "Klicken Sie hier für weitere Informationen.",
+  "title": "Wie hoch ist der Anteil der Bevölkerung ab 65 Jahren in der EU?",
+  "subtitle": "Im Jahr 2025 waren 21,9 % der EU-Bevölkerung 65 Jahre und älter, gegenüber 21,6 % im Jahr 2024 und 19,1 % im Jahr 2015. Italien verzeichnete mit 24,7 % den höchsten Anteil, Luxemburg mit 15,2 % den niedrigsten.",
+  "linkDataAccessDescription": "Greifen Sie auf die Daten zu.",
+  "customUnitLabel": "Bevölkerung",
+  "tooltipExtraInfoLabel": "Klicken Sie hier für weitere Informationen."
 }

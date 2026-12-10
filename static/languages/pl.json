@@ -4,10 +4,15 @@
   "legend1": "Brak dostępnych danych",
   "tooltip1": "populacji",
   "textSourceDescription": "Źródło",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Notatka",
-  "textNote": "Udział ludności powyżej 65 roku życia na podstawie statystyk dotyczących udziału ludności w wieku 65-79 lat i powyżej 79 lat.",
+  "textNote": "Liczby przedstawiają łączny udział osób w wieku 65–79 lat i 80 lat i więcej w całkowitej liczbie ludności każdego kraju na dzień 1 stycznia 2025 r. Liczby dla Francji, Polski i Rumunii są wstępne i/lub szacunkowe.",
   "textDataAccess": "Dostęp do danych",
   "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010__custom_12163365/default/table?lang=en",
-  "textCountryClick": "Kliknij, aby uzyskać więcej informacji"
+  "textCountryClick": "Kliknij, aby uzyskać więcej informacji",
+  "title": "Jaki jest odsetek osób w wieku 65 lat i więcej w UE?",
+  "subtitle": "W 2025 r. 21,9% populacji UE stanowiły osoby w wieku 65 lat i starsze, w porównaniu z 21,6% w 2024 r. i 19,1% w 2015 r. Najwyższy odsetek, wynoszący 24,7%, odnotowano we Włoszech, a najniższy w Luksemburgu – 15,2%.",
+  "linkDataAccessDescription": "Dostęp do danych",
+  "customUnitLabel": "populacji",
+  "tooltipExtraInfoLabel": "Kliknij, aby uzyskać więcej informacji"
 }

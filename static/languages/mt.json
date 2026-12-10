@@ -4,10 +4,15 @@
   "legend1": "L-ebda dejta disponibbli",
   "tooltip1": "tal-popolazzjoni",
   "textSourceDescription": "Sors",
-  "textSource": "L-Eurostat",
+  "textSource": "L-Eurostat (2026)",
   "textNoteDescription": "Nota",
-  "textNote": "Is-sehem tal-popolazzjoni 'l fuq minn 65 sena bbażat fuq statistika għas-sehem tal-popolazzjoni ta' bejn 65-79 sena u 'l fuq minn 79 sena.",
+  "textNote": "Iċ-ċifri jirrappreżentaw is-sehem ikkombinat ta’ persuni ta’ bejn il-65 u d-79 sena u ta’ 80 sena jew aktar fil-popolazzjoni totali ta’ kull pajjiż mill-1 ta’ Jannar 2025. Iċ-ċifri għal Franza, il-Polonja u r-Rumanija huma preliminari u/jew stmati.",
   "textDataAccess": "Aċċessa d-dejta",
   "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010__custom_12163365/default/table?lang=en",
-  "textCountryClick": "Ikklikkja għal aktar tagħrif"
+  "textCountryClick": "Ikklikkja għal aktar tagħrif",
+  "title": "X'inhu s-sehem ta' persuni li għandhom 65 sena jew aktar fl-UE?",
+  "subtitle": "Fl-2025, 21.9% tal-popolazzjoni tal-UE kellha 65 sena jew aktar, żieda mill-21.6% fl-2024 u d-19.1% fl-2015. L-Italja rreġistrat l-ogħla sehem b'24.7%, filwaqt li l-Lussemburgu kellu l-inqas b'15.2%.",
+  "linkDataAccessDescription": "Aċċessa d-dejta",
+  "customUnitLabel": "tal-popolazzjoni",
+  "tooltipExtraInfoLabel": "Ikklikkja għal aktar tagħrif"
 }

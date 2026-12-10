@@ -4,10 +4,15 @@
   "legend1": "Nema dostupnih podataka",
   "tooltip1": "stanovništva",
   "textSourceDescription": "Izvor",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026.)",
   "textNoteDescription": "Bilješka",
-  "textNote": "Udio stanovništva starijeg od 65 godina na temelju statistike u odnosu na udio stanovništva u dobi od 65-79 godina i starijeg od 79 godina.",
+  "textNote": "Brojke predstavljaju kombinirani udio osoba u dobi od 65 do 79 godina i 80 i više godina u ukupnom stanovništvu svake zemlje od 1. siječnja 2025. Brojke za Francusku, Poljsku i Rumunjsku su preliminarne i/ili procijenjene.",
   "textDataAccess": "Pristup podacima",
   "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010__custom_12163365/default/table?lang=en",
-  "textCountryClick": "Kliknite za više informacija"
+  "textCountryClick": "Kliknite za više informacija",
+  "title": "Koliki je udio ljudi u dobi od 65 i više godina u EU?",
+  "subtitle": "U 2025. godini 21,9% stanovništva EU bilo je u dobi od 65 i više godina, što je porast u odnosu na 21,6% u 2024. i 19,1% u 2015. godini. Italija je zabilježila najveći udio s 24,7%, dok je Luksemburg imao najniži s 15,2%.",
+  "linkDataAccessDescription": "Pristup podacima",
+  "customUnitLabel": "stanovništva",
+  "tooltipExtraInfoLabel": "Kliknite za više informacija"
 }

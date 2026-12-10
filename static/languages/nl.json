@@ -4,10 +4,15 @@
   "legend1": "Geen gegevens beschikbaar",
   "tooltip1": "van de bevolking",
   "textSourceDescription": "Bron",
-  "textSource": "Eurostat",
+  "textSource": "Eurostat (2026)",
   "textNoteDescription": "Opmerking",
-  "textNote": "Het aandeel van de bevolking ouder dan 65 jaar is gebaseerd op statistieken over de bevolking in de leeftijdsgroepen 65-79 en ouder dan 79 jaar.",
+  "textNote": "De cijfers geven het gecombineerde aandeel weer van personen van 65-79 jaar en 80 jaar en ouder in de totale bevolking van elk land per 1 januari 2025. De cijfers voor Frankrijk, Polen en Roemenië zijn voorlopig en/of schattingen.",
   "textDataAccess": "Toegang tot de gegevens",
   "linkDataAccess": "https://ec.europa.eu/eurostat/databrowser/view/tps00010__custom_12163365/default/table?lang=en",
-  "textCountryClick": "Klik hier voor meer informatie"
+  "textCountryClick": "Klik hier voor meer informatie",
+  "title": "Wat is het percentage mensen van 65 jaar en ouder in de EU?",
+  "subtitle": "In 2025 was 21,9% van de EU-bevolking 65 jaar of ouder, een stijging ten opzichte van 21,6% in 2024 en 19,1% in 2015. Italië had het hoogste aandeel met 24,7%, terwijl Luxemburg het laagste had met 15,2%.",
+  "linkDataAccessDescription": "Toegang tot de gegevens",
+  "customUnitLabel": "van de bevolking",
+  "tooltipExtraInfoLabel": "Klik hier voor meer informatie"
 }
